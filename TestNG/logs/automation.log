@@ -1,0 +1,123 @@
+2026-04-13 23:03:45 INFO  ExtentReportListner:37 - Extent Report initialized. Suite started: EcommerceSuite
+2026-04-13 23:03:45 INFO  SuiteSetup:19 - ===== Test Setup Started =====
+2026-04-13 23:03:45 INFO  SuiteSetup:23 - Browser from config: chrome
+2026-04-13 23:03:46 INFO  SuiteSetup:26 - Driver initialized successfully.
+2026-04-13 23:03:46 INFO  SuiteSetup:29 - Pages initialized successfully.
+2026-04-13 23:03:49 INFO  SuiteSetup:32 - URL launched: https://ecommerce-playground.lambdatest.io/
+2026-04-13 23:03:49 INFO  SuiteSetup:33 - ===== Test Setup Completed =====
+2026-04-13 23:03:50 INFO  ExtentReportListner:53 - Test started: verifyNavigationToRegisterPage
+2026-04-13 23:03:50 INFO  HomePageTestCases:25 - TC-HP01: Verify navigation to Register page
+2026-04-13 23:03:54 INFO  HomePageTestCases:33 - TC-HP01 PASSED
+2026-04-13 23:03:54 INFO  ExtentReportListner:59 - Test PASSED: verifyNavigationToRegisterPage
+2026-04-13 23:03:55 INFO  ExtentReportListner:53 - Test started: verifyNavigationToLoginPage
+2026-04-13 23:03:55 INFO  HomePageTestCases:39 - TC-HP02: Verify navigation to Login page
+2026-04-13 23:03:56 INFO  HomePageTestCases:47 - TC-HP02 PASSED
+2026-04-13 23:03:56 INFO  ExtentReportListner:59 - Test PASSED: verifyNavigationToLoginPage
+2026-04-13 23:03:57 INFO  ExtentReportListner:53 - Test started: verifyHomePageTitle
+2026-04-13 23:03:57 INFO  HomePageTestCases:53 - TC-HP03: Verify homepage title
+2026-04-13 23:03:57 INFO  HomePageTestCases:57 - TC-HP03 PASSED - Title: Your Store
+2026-04-13 23:03:57 INFO  ExtentReportListner:59 - Test PASSED: verifyHomePageTitle
+2026-04-13 23:03:57 INFO  SuiteSetup:50 - ===== Test Teardown =====
+2026-04-13 23:03:57 INFO  SuiteSetup:19 - ===== Test Setup Started =====
+2026-04-13 23:03:57 INFO  SuiteSetup:23 - Browser from config: chrome
+2026-04-13 23:03:58 INFO  SuiteSetup:26 - Driver initialized successfully.
+2026-04-13 23:03:58 INFO  SuiteSetup:29 - Pages initialized successfully.
+2026-04-13 23:04:01 INFO  SuiteSetup:32 - URL launched: https://ecommerce-playground.lambdatest.io/
+2026-04-13 23:04:01 INFO  SuiteSetup:33 - ===== Test Setup Completed =====
+2026-04-13 23:04:01 INFO  RegisterAccountTestCases:21 - Clearing session and navigating to base URL before each test
+2026-04-13 23:04:03 INFO  ExtentReportListner:53 - Test started: verifySuccessfulRegistration
+2026-04-13 23:04:03 INFO  RegisterAccountTestCases:32 - TC-R01: Verify successful registration with valid data
+2026-04-13 23:04:12 INFO  RegisterAccountTestCases:45 - TC-R01 PASSED
+2026-04-13 23:04:12 INFO  ExtentReportListner:59 - Test PASSED: verifySuccessfulRegistration
+2026-04-13 23:04:12 INFO  RegisterAccountTestCases:21 - Clearing session and navigating to base URL before each test
+2026-04-13 23:04:13 INFO  ExtentReportListner:53 - Test started: verifyRegistrationWithDuplicateEmail
+2026-04-13 23:04:13 INFO  RegisterAccountTestCases:52 - TC-R02: Verify registration with duplicate/already registered email
+2026-04-13 23:04:14 INFO  RegisterAccountTestCases:58 - TC-R02: Using existing email: test123@gmail.com
+2026-04-13 23:04:15 INFO  RegisterAccountTestCases:65 - TC-R02 PASSED
+2026-04-13 23:04:15 INFO  ExtentReportListner:59 - Test PASSED: verifyRegistrationWithDuplicateEmail
+2026-04-13 23:04:15 INFO  RegisterAccountTestCases:21 - Clearing session and navigating to base URL before each test
+2026-04-13 23:04:22 INFO  ExtentReportListner:53 - Test started: verifyRegistrationWithPasswordMismatch
+2026-04-13 23:04:22 INFO  RegisterAccountTestCases:71 - TC-R03: Verify registration with mismatched passwords
+2026-04-13 23:04:25 INFO  RegisterAccountTestCases:81 - TC-R03 PASSED
+2026-04-13 23:04:25 INFO  ExtentReportListner:59 - Test PASSED: verifyRegistrationWithPasswordMismatch
+2026-04-13 23:04:25 INFO  RegisterAccountTestCases:21 - Clearing session and navigating to base URL before each test
+2026-04-13 23:04:27 INFO  ExtentReportListner:53 - Test started: verifyRegistrationWithAllFieldsEmpty
+2026-04-13 23:04:27 INFO  RegisterAccountTestCases:87 - TC-R04: Verify registration with all fields empty
+2026-04-13 23:04:29 INFO  RegisterAccountTestCases:95 - TC-R04 PASSED
+2026-04-13 23:04:29 INFO  ExtentReportListner:59 - Test PASSED: verifyRegistrationWithAllFieldsEmpty
+2026-04-13 23:04:29 INFO  RegisterAccountTestCases:21 - Clearing session and navigating to base URL before each test
+2026-04-13 23:04:31 INFO  ExtentReportListner:53 - Test started: verifyRegistrationWithInvalidEmailFormat
+2026-04-13 23:04:31 INFO  RegisterAccountTestCases:101 - TC-R05: Verify registration with invalid email format
+2026-04-13 23:04:33 INFO  RegisterAccountTestCases:109 - TC-R05 PASSED
+2026-04-13 23:04:33 INFO  ExtentReportListner:59 - Test PASSED: verifyRegistrationWithInvalidEmailFormat
+2026-04-13 23:04:33 INFO  RegisterAccountTestCases:21 - Clearing session and navigating to base URL before each test
+2026-04-13 23:04:35 INFO  ExtentReportListner:53 - Test started: verifyRegistrationWithoutPrivacyPolicy
+2026-04-13 23:04:35 INFO  RegisterAccountTestCases:115 - TC-R06: Verify registration without accepting privacy policy
+2026-04-13 23:04:37 INFO  RegisterAccountTestCases:128 - TC-R06 PASSED
+2026-04-13 23:04:37 INFO  ExtentReportListner:59 - Test PASSED: verifyRegistrationWithoutPrivacyPolicy
+2026-04-13 23:04:37 INFO  RegisterAccountTestCases:21 - Clearing session and navigating to base URL before each test
+2026-04-13 23:04:39 INFO  ExtentReportListner:53 - Test started: verifyRegistrationWithWeakPassword
+2026-04-13 23:04:39 INFO  RegisterAccountTestCases:134 - TC-R07: Verify registration with weak/short password
+2026-04-13 23:04:41 INFO  RegisterAccountTestCases:144 - TC-R07 PASSED
+2026-04-13 23:04:41 INFO  ExtentReportListner:59 - Test PASSED: verifyRegistrationWithWeakPassword
+2026-04-13 23:04:41 INFO  SuiteSetup:50 - ===== Test Teardown =====
+2026-04-13 23:04:42 INFO  SuiteSetup:19 - ===== Test Setup Started =====
+2026-04-13 23:04:42 INFO  SuiteSetup:23 - Browser from config: chrome
+2026-04-13 23:04:42 INFO  SuiteSetup:26 - Driver initialized successfully.
+2026-04-13 23:04:42 INFO  SuiteSetup:29 - Pages initialized successfully.
+2026-04-13 23:04:46 INFO  SuiteSetup:32 - URL launched: https://ecommerce-playground.lambdatest.io/
+2026-04-13 23:04:46 INFO  SuiteSetup:33 - ===== Test Setup Completed =====
+2026-04-13 23:04:46 INFO  LoginTestCases:19 - Clearing session and navigating to base URL before each test
+2026-04-13 23:04:47 INFO  ExtentReportListner:53 - Test started: verifyLoginPageElementsAreVisible
+2026-04-13 23:04:47 INFO  LoginTestCases:30 - TC-L01: Verify all login page elements are visible
+2026-04-13 23:04:50 INFO  LoginTestCases:42 - TC-L01 PASSED - All login page elements are visible
+2026-04-13 23:04:50 INFO  ExtentReportListner:59 - Test PASSED: verifyLoginPageElementsAreVisible
+2026-04-13 23:04:50 INFO  LoginTestCases:19 - Clearing session and navigating to base URL before each test
+2026-04-13 23:04:51 INFO  ExtentReportListner:53 - Test started: verifySuccessfulLogin
+2026-04-13 23:04:51 INFO  LoginTestCases:50 - TC-L02: Verify successful login with valid credentials
+2026-04-13 23:04:56 INFO  LoginTestCases:59 - TC-L02 PASSED
+2026-04-13 23:04:56 INFO  ExtentReportListner:59 - Test PASSED: verifySuccessfulLogin
+2026-04-13 23:04:56 INFO  LoginTestCases:19 - Clearing session and navigating to base URL before each test
+2026-04-13 23:04:57 INFO  ExtentReportListner:53 - Test started: verifyLoginWithInvalidCredentials
+2026-04-13 23:04:57 INFO  LoginTestCases:67 - TC-L04: Verify login with invalid credentials
+2026-04-13 23:05:00 INFO  LoginTestCases:76 - TC-L04 PASSED - Error message validated
+2026-04-13 23:05:00 INFO  ExtentReportListner:59 - Test PASSED: verifyLoginWithInvalidCredentials
+2026-04-13 23:05:00 INFO  LoginTestCases:19 - Clearing session and navigating to base URL before each test
+2026-04-13 23:05:02 INFO  ExtentReportListner:53 - Test started: verifyLoginWithWrongPassword
+2026-04-13 23:05:02 INFO  LoginTestCases:82 - TC-L05: Verify login with correct email but wrong password
+2026-04-13 23:05:04 INFO  LoginTestCases:89 - TC-L05 PASSED
+2026-04-13 23:05:04 INFO  ExtentReportListner:59 - Test PASSED: verifyLoginWithWrongPassword
+2026-04-13 23:05:04 INFO  LoginTestCases:19 - Clearing session and navigating to base URL before each test
+2026-04-13 23:05:06 INFO  ExtentReportListner:53 - Test started: verifyLoginWithEmptyEmail
+2026-04-13 23:05:06 INFO  LoginTestCases:97 - TC-L06: Verify login with empty email
+2026-04-13 23:05:07 INFO  LoginTestCases:107 - TC-L06 PASSED - Browser validation triggered for empty email
+2026-04-13 23:05:07 INFO  ExtentReportListner:59 - Test PASSED: verifyLoginWithEmptyEmail
+2026-04-13 23:05:07 INFO  LoginTestCases:19 - Clearing session and navigating to base URL before each test
+2026-04-13 23:05:09 INFO  ExtentReportListner:53 - Test started: verifyLoginWithEmptyPassword
+2026-04-13 23:05:09 INFO  LoginTestCases:113 - TC-L07: Verify login with empty password
+2026-04-13 23:05:11 INFO  LoginTestCases:123 - TC-L07 PASSED
+2026-04-13 23:05:11 INFO  ExtentReportListner:59 - Test PASSED: verifyLoginWithEmptyPassword
+2026-04-13 23:05:11 INFO  LoginTestCases:19 - Clearing session and navigating to base URL before each test
+2026-04-13 23:05:13 INFO  ExtentReportListner:53 - Test started: verifyLoginWithBothFieldsEmpty
+2026-04-13 23:05:13 INFO  LoginTestCases:129 - TC-L08: Verify login with both email and password empty
+2026-04-13 23:05:14 INFO  LoginTestCases:139 - TC-L08 PASSED
+2026-04-13 23:05:14 INFO  ExtentReportListner:59 - Test PASSED: verifyLoginWithBothFieldsEmpty
+2026-04-13 23:05:14 INFO  LoginTestCases:19 - Clearing session and navigating to base URL before each test
+2026-04-13 23:05:16 INFO  ExtentReportListner:53 - Test started: verifyLoginWithInvalidEmailFormat
+2026-04-13 23:05:16 INFO  LoginTestCases:145 - TC-L09: Verify login with invalid email format
+2026-04-13 23:05:18 INFO  LoginTestCases:155 - TC-L09 PASSED
+2026-04-13 23:05:18 INFO  ExtentReportListner:59 - Test PASSED: verifyLoginWithInvalidEmailFormat
+2026-04-13 23:05:18 INFO  SuiteSetup:50 - ===== Test Teardown =====
+2026-04-13 23:05:19 INFO  SuiteSetup:19 - ===== Test Setup Started =====
+2026-04-13 23:05:19 INFO  SuiteSetup:23 - Browser from config: chrome
+2026-04-13 23:05:19 INFO  SuiteSetup:26 - Driver initialized successfully.
+2026-04-13 23:05:19 INFO  SuiteSetup:29 - Pages initialized successfully.
+2026-04-13 23:05:23 INFO  SuiteSetup:32 - URL launched: https://ecommerce-playground.lambdatest.io/
+2026-04-13 23:05:23 INFO  SuiteSetup:33 - ===== Test Setup Completed =====
+2026-04-13 23:05:23 INFO  LogoutTestCases:19 - Clearing session and navigating to base URL before each test
+2026-04-13 23:05:25 INFO  ExtentReportListner:53 - Test started: verifySuccessfulLogout
+2026-04-13 23:05:25 INFO  LogoutTestCases:30 - TC-LO01: Verify successful login and logout
+2026-04-13 23:05:32 INFO  LogoutTestCases:48 - TC-LO01 PASSED
+2026-04-13 23:05:32 INFO  ExtentReportListner:59 - Test PASSED: verifySuccessfulLogout
+2026-04-13 23:05:32 INFO  SuiteSetup:50 - ===== Test Teardown =====
+2026-04-13 23:05:32 INFO  ExtentReportListner:45 - Suite finished: EcommerceSuite. Extent Report flushed.

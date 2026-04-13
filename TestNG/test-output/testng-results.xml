@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="19" passed="19" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-13T23:03:45 IST" name="EcommerceSuite" finished-at="2026-04-13T23:05:32 IST" duration-ms="106928">
+    <groups>
+      <group name="logout">
+        <method signature="LogoutTestCases.verifySuccessfulLogout()[pri:1, instance:testCases.LogoutTestCases@b2c5e07]" name="verifySuccessfulLogout" class="testCases.LogoutTestCases"/>
+      </group> <!-- logout -->
+      <group name="regression">
+        <method signature="RegisterAccountTestCases.verifyRegistrationWithDuplicateEmail()[pri:2, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifyRegistrationWithDuplicateEmail" class="testCases.RegisterAccountTestCases"/>
+        <method signature="LoginTestCases.verifyLoginWithInvalidCredentials()[pri:3, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginWithInvalidCredentials" class="testCases.LoginTestCases"/>
+        <method signature="LoginTestCases.verifyLoginWithWrongPassword()[pri:4, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginWithWrongPassword" class="testCases.LoginTestCases"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="HomePageTestCases.verifyNavigationToRegisterPage()[pri:1, instance:testCases.HomePageTestCases@1458ed9c]" name="verifyNavigationToRegisterPage" class="testCases.HomePageTestCases"/>
+        <method signature="HomePageTestCases.verifyNavigationToLoginPage()[pri:2, instance:testCases.HomePageTestCases@1458ed9c]" name="verifyNavigationToLoginPage" class="testCases.HomePageTestCases"/>
+        <method signature="HomePageTestCases.verifyHomePageTitle()[pri:3, instance:testCases.HomePageTestCases@1458ed9c]" name="verifyHomePageTitle" class="testCases.HomePageTestCases"/>
+        <method signature="RegisterAccountTestCases.verifySuccessfulRegistration()[pri:1, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifySuccessfulRegistration" class="testCases.RegisterAccountTestCases"/>
+        <method signature="LoginTestCases.verifyLoginPageElementsAreVisible()[pri:1, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginPageElementsAreVisible" class="testCases.LoginTestCases"/>
+        <method signature="LoginTestCases.verifySuccessfulLogin()[pri:2, instance:testCases.LoginTestCases@4331d187]" name="verifySuccessfulLogin" class="testCases.LoginTestCases"/>
+        <method signature="LogoutTestCases.verifySuccessfulLogout()[pri:1, instance:testCases.LogoutTestCases@b2c5e07]" name="verifySuccessfulLogout" class="testCases.LogoutTestCases"/>
+      </group> <!-- smoke -->
+      <group name="login">
+        <method signature="LoginTestCases.verifyLoginPageElementsAreVisible()[pri:1, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginPageElementsAreVisible" class="testCases.LoginTestCases"/>
+        <method signature="LoginTestCases.verifySuccessfulLogin()[pri:2, instance:testCases.LoginTestCases@4331d187]" name="verifySuccessfulLogin" class="testCases.LoginTestCases"/>
+        <method signature="LoginTestCases.verifyLoginWithInvalidCredentials()[pri:3, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginWithInvalidCredentials" class="testCases.LoginTestCases"/>
+        <method signature="LoginTestCases.verifyLoginWithWrongPassword()[pri:4, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginWithWrongPassword" class="testCases.LoginTestCases"/>
+        <method signature="LoginTestCases.verifyLoginWithEmptyEmail()[pri:5, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginWithEmptyEmail" class="testCases.LoginTestCases"/>
+        <method signature="LoginTestCases.verifyLoginWithEmptyPassword()[pri:6, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginWithEmptyPassword" class="testCases.LoginTestCases"/>
+        <method signature="LoginTestCases.verifyLoginWithBothFieldsEmpty()[pri:7, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginWithBothFieldsEmpty" class="testCases.LoginTestCases"/>
+        <method signature="LoginTestCases.verifyLoginWithInvalidEmailFormat()[pri:8, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginWithInvalidEmailFormat" class="testCases.LoginTestCases"/>
+      </group> <!-- login -->
+      <group name="field-validation">
+        <method signature="RegisterAccountTestCases.verifyRegistrationWithPasswordMismatch()[pri:3, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifyRegistrationWithPasswordMismatch" class="testCases.RegisterAccountTestCases"/>
+        <method signature="RegisterAccountTestCases.verifyRegistrationWithAllFieldsEmpty()[pri:4, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifyRegistrationWithAllFieldsEmpty" class="testCases.RegisterAccountTestCases"/>
+        <method signature="RegisterAccountTestCases.verifyRegistrationWithInvalidEmailFormat()[pri:5, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifyRegistrationWithInvalidEmailFormat" class="testCases.RegisterAccountTestCases"/>
+        <method signature="RegisterAccountTestCases.verifyRegistrationWithoutPrivacyPolicy()[pri:6, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifyRegistrationWithoutPrivacyPolicy" class="testCases.RegisterAccountTestCases"/>
+        <method signature="RegisterAccountTestCases.verifyRegistrationWithWeakPassword()[pri:7, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifyRegistrationWithWeakPassword" class="testCases.RegisterAccountTestCases"/>
+        <method signature="LoginTestCases.verifyLoginWithEmptyEmail()[pri:5, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginWithEmptyEmail" class="testCases.LoginTestCases"/>
+        <method signature="LoginTestCases.verifyLoginWithEmptyPassword()[pri:6, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginWithEmptyPassword" class="testCases.LoginTestCases"/>
+        <method signature="LoginTestCases.verifyLoginWithBothFieldsEmpty()[pri:7, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginWithBothFieldsEmpty" class="testCases.LoginTestCases"/>
+        <method signature="LoginTestCases.verifyLoginWithInvalidEmailFormat()[pri:8, instance:testCases.LoginTestCases@4331d187]" name="verifyLoginWithInvalidEmailFormat" class="testCases.LoginTestCases"/>
+      </group> <!-- field-validation -->
+      <group name="register">
+        <method signature="RegisterAccountTestCases.verifySuccessfulRegistration()[pri:1, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifySuccessfulRegistration" class="testCases.RegisterAccountTestCases"/>
+        <method signature="RegisterAccountTestCases.verifyRegistrationWithDuplicateEmail()[pri:2, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifyRegistrationWithDuplicateEmail" class="testCases.RegisterAccountTestCases"/>
+        <method signature="RegisterAccountTestCases.verifyRegistrationWithPasswordMismatch()[pri:3, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifyRegistrationWithPasswordMismatch" class="testCases.RegisterAccountTestCases"/>
+        <method signature="RegisterAccountTestCases.verifyRegistrationWithAllFieldsEmpty()[pri:4, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifyRegistrationWithAllFieldsEmpty" class="testCases.RegisterAccountTestCases"/>
+        <method signature="RegisterAccountTestCases.verifyRegistrationWithInvalidEmailFormat()[pri:5, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifyRegistrationWithInvalidEmailFormat" class="testCases.RegisterAccountTestCases"/>
+        <method signature="RegisterAccountTestCases.verifyRegistrationWithoutPrivacyPolicy()[pri:6, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifyRegistrationWithoutPrivacyPolicy" class="testCases.RegisterAccountTestCases"/>
+        <method signature="RegisterAccountTestCases.verifyRegistrationWithWeakPassword()[pri:7, instance:testCases.RegisterAccountTestCases@24ba9639]" name="verifyRegistrationWithWeakPassword" class="testCases.RegisterAccountTestCases"/>
+      </group> <!-- register -->
+      <group name="homepage">
+        <method signature="HomePageTestCases.verifyNavigationToRegisterPage()[pri:1, instance:testCases.HomePageTestCases@1458ed9c]" name="verifyNavigationToRegisterPage" class="testCases.HomePageTestCases"/>
+        <method signature="HomePageTestCases.verifyNavigationToLoginPage()[pri:2, instance:testCases.HomePageTestCases@1458ed9c]" name="verifyNavigationToLoginPage" class="testCases.HomePageTestCases"/>
+        <method signature="HomePageTestCases.verifyHomePageTitle()[pri:3, instance:testCases.HomePageTestCases@1458ed9c]" name="verifyHomePageTitle" class="testCases.HomePageTestCases"/>
+      </group> <!-- homepage -->
+    </groups>
+    <test started-at="2026-04-13T23:03:45 IST" name="HomePageTests" finished-at="2026-04-13T23:03:57 IST" duration-ms="12382">
+      <class name="testCases.HomePageTestCases">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.HomePageTestCases@1458ed9c]" started-at="2026-04-13T23:03:45 IST" name="setup" finished-at="2026-04-13T23:03:49 IST" duration-ms="4397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.HomePageTestCases@1458ed9c]" started-at="2026-04-13T23:03:49 IST" name="setupTest" finished-at="2026-04-13T23:03:50 IST" duration-ms="1149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyNavigationToRegisterPage()[pri:1, instance:testCases.HomePageTestCases@1458ed9c]" started-at="2026-04-13T23:03:50 IST" name="verifyNavigationToRegisterPage" description="Verify navigation to Register page from HomePage" finished-at="2026-04-13T23:03:54 IST" duration-ms="3811" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNavigationToRegisterPage -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.HomePageTestCases@1458ed9c]" started-at="2026-04-13T23:03:54 IST" name="setupTest" finished-at="2026-04-13T23:03:55 IST" duration-ms="601" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyNavigationToLoginPage()[pri:2, instance:testCases.HomePageTestCases@1458ed9c]" started-at="2026-04-13T23:03:55 IST" name="verifyNavigationToLoginPage" description="Verify navigation to Login page from HomePage" finished-at="2026-04-13T23:03:56 IST" duration-ms="1304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNavigationToLoginPage -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.HomePageTestCases@1458ed9c]" started-at="2026-04-13T23:03:56 IST" name="setupTest" finished-at="2026-04-13T23:03:57 IST" duration-ms="721" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyHomePageTitle()[pri:3, instance:testCases.HomePageTestCases@1458ed9c]" started-at="2026-04-13T23:03:57 IST" name="verifyHomePageTitle" description="Verify page title on homepage" finished-at="2026-04-13T23:03:57 IST" duration-ms="132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageTitle -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:testCases.HomePageTestCases@1458ed9c]" started-at="2026-04-13T23:03:57 IST" name="quit" finished-at="2026-04-13T23:03:57 IST" duration-ms="206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- testCases.HomePageTestCases -->
+    </test> <!-- HomePageTests -->
+    <test started-at="2026-04-13T23:03:57 IST" name="RegisterTests" finished-at="2026-04-13T23:04:42 IST" duration-ms="44343">
+      <class name="testCases.RegisterAccountTestCases">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:03:57 IST" name="setup" finished-at="2026-04-13T23:04:01 IST" duration-ms="3886" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:01 IST" name="setupTest" finished-at="2026-04-13T23:04:03 IST" duration-ms="1950" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifySuccessfulRegistration()[pri:1, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:03 IST" name="verifySuccessfulRegistration" description="Verify successful registration with valid data" finished-at="2026-04-13T23:04:12 IST" duration-ms="8506" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySuccessfulRegistration -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:12 IST" name="setupTest" finished-at="2026-04-13T23:04:13 IST" duration-ms="1313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyRegistrationWithDuplicateEmail()[pri:2, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:13 IST" name="verifyRegistrationWithDuplicateEmail" description="Verify registration fails with already registered email" finished-at="2026-04-13T23:04:15 IST" duration-ms="2348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegistrationWithDuplicateEmail -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:15 IST" name="setupTest" finished-at="2026-04-13T23:04:22 IST" duration-ms="6731" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyRegistrationWithPasswordMismatch()[pri:3, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:22 IST" name="verifyRegistrationWithPasswordMismatch" description="Verify registration fails with password mismatch" finished-at="2026-04-13T23:04:25 IST" duration-ms="2916" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegistrationWithPasswordMismatch -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:25 IST" name="setupTest" finished-at="2026-04-13T23:04:27 IST" duration-ms="1976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyRegistrationWithAllFieldsEmpty()[pri:4, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:27 IST" name="verifyRegistrationWithAllFieldsEmpty" description="Verify registration fails when all fields are empty" finished-at="2026-04-13T23:04:29 IST" duration-ms="2308" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegistrationWithAllFieldsEmpty -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:29 IST" name="setupTest" finished-at="2026-04-13T23:04:31 IST" duration-ms="1900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyRegistrationWithInvalidEmailFormat()[pri:5, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:31 IST" name="verifyRegistrationWithInvalidEmailFormat" description="Verify registration with invalid email format" finished-at="2026-04-13T23:04:33 IST" duration-ms="1946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegistrationWithInvalidEmailFormat -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:33 IST" name="setupTest" finished-at="2026-04-13T23:04:35 IST" duration-ms="1786" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyRegistrationWithoutPrivacyPolicy()[pri:6, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:35 IST" name="verifyRegistrationWithoutPrivacyPolicy" description="Verify registration without accepting privacy policy" finished-at="2026-04-13T23:04:37 IST" duration-ms="2197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegistrationWithoutPrivacyPolicy -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:37 IST" name="setupTest" finished-at="2026-04-13T23:04:39 IST" duration-ms="1857" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyRegistrationWithWeakPassword()[pri:7, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:39 IST" name="verifyRegistrationWithWeakPassword" description="Verify registration with short (weak) password" finished-at="2026-04-13T23:04:41 IST" duration-ms="2447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegistrationWithWeakPassword -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:testCases.RegisterAccountTestCases@24ba9639]" started-at="2026-04-13T23:04:41 IST" name="quit" finished-at="2026-04-13T23:04:42 IST" duration-ms="260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- testCases.RegisterAccountTestCases -->
+    </test> <!-- RegisterTests -->
+    <test started-at="2026-04-13T23:04:42 IST" name="LoginTests" finished-at="2026-04-13T23:05:18 IST" duration-ms="36932">
+      <class name="testCases.LoginTestCases">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:04:42 IST" name="setup" finished-at="2026-04-13T23:04:46 IST" duration-ms="4264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:04:46 IST" name="setupTest" finished-at="2026-04-13T23:04:47 IST" duration-ms="1566" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyLoginPageElementsAreVisible()[pri:1, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:04:47 IST" name="verifyLoginPageElementsAreVisible" description="Verify all login page elements are visible" finished-at="2026-04-13T23:04:50 IST" duration-ms="2694" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginPageElementsAreVisible -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:04:50 IST" name="setupTest" finished-at="2026-04-13T23:04:51 IST" duration-ms="1300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifySuccessfulLogin()[pri:2, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:04:51 IST" name="verifySuccessfulLogin" description="Verify successful login with valid credentials" finished-at="2026-04-13T23:04:56 IST" duration-ms="4529" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySuccessfulLogin -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:04:56 IST" name="setupTest" finished-at="2026-04-13T23:04:57 IST" duration-ms="1419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyLoginWithInvalidCredentials()[pri:3, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:04:57 IST" name="verifyLoginWithInvalidCredentials" description="Verify login with invalid email and password" finished-at="2026-04-13T23:05:00 IST" duration-ms="2447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidCredentials -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:05:00 IST" name="setupTest" finished-at="2026-04-13T23:05:01 IST" duration-ms="1706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyLoginWithWrongPassword()[pri:4, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:05:01 IST" name="verifyLoginWithWrongPassword" description="Verify login with wrong password for valid email" finished-at="2026-04-13T23:05:04 IST" duration-ms="2239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithWrongPassword -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:05:04 IST" name="setupTest" finished-at="2026-04-13T23:05:06 IST" duration-ms="1764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyLoginWithEmptyEmail()[pri:5, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:05:06 IST" name="verifyLoginWithEmptyEmail" description="Verify login with empty email field stays on login page" finished-at="2026-04-13T23:05:07 IST" duration-ms="1932" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithEmptyEmail -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:05:07 IST" name="setupTest" finished-at="2026-04-13T23:05:09 IST" duration-ms="1831" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyLoginWithEmptyPassword()[pri:6, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:05:09 IST" name="verifyLoginWithEmptyPassword" description="Verify login with empty password stays on login page" finished-at="2026-04-13T23:05:11 IST" duration-ms="1382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithEmptyPassword -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:05:11 IST" name="setupTest" finished-at="2026-04-13T23:05:13 IST" duration-ms="2202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyLoginWithBothFieldsEmpty()[pri:7, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:05:13 IST" name="verifyLoginWithBothFieldsEmpty" description="Verify login with both fields empty" finished-at="2026-04-13T23:05:14 IST" duration-ms="1360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithBothFieldsEmpty -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:05:14 IST" name="setupTest" finished-at="2026-04-13T23:05:16 IST" duration-ms="2095" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifyLoginWithInvalidEmailFormat()[pri:8, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:05:16 IST" name="verifyLoginWithInvalidEmailFormat" description="Verify login with invalid email format" finished-at="2026-04-13T23:05:18 IST" duration-ms="1918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidEmailFormat -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:testCases.LoginTestCases@4331d187]" started-at="2026-04-13T23:05:18 IST" name="quit" finished-at="2026-04-13T23:05:18 IST" duration-ms="264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- testCases.LoginTestCases -->
+    </test> <!-- LoginTests -->
+    <test started-at="2026-04-13T23:05:19 IST" name="LogoutTests" finished-at="2026-04-13T23:05:32 IST" duration-ms="13228">
+      <class name="testCases.LogoutTestCases">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.LogoutTestCases@b2c5e07]" started-at="2026-04-13T23:05:19 IST" name="setup" finished-at="2026-04-13T23:05:23 IST" duration-ms="4844" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:testCases.LogoutTestCases@b2c5e07]" started-at="2026-04-13T23:05:23 IST" name="setupTest" finished-at="2026-04-13T23:05:25 IST" duration-ms="2048" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="verifySuccessfulLogout()[pri:1, instance:testCases.LogoutTestCases@b2c5e07]" started-at="2026-04-13T23:05:25 IST" name="verifySuccessfulLogout" description="Verify successful login and logout" finished-at="2026-04-13T23:05:32 IST" duration-ms="6111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySuccessfulLogout -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:testCases.LogoutTestCases@b2c5e07]" started-at="2026-04-13T23:05:32 IST" name="quit" finished-at="2026-04-13T23:05:32 IST" duration-ms="223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- testCases.LogoutTestCases -->
+    </test> <!-- LogoutTests -->
+  </suite> <!-- EcommerceSuite -->
+</testng-results>
